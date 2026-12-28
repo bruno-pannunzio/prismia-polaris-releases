@@ -36,8 +36,8 @@ questions or problems, [open an issue](https://github.com/bruno-pannunzio/prismi
 
 ## Terms
 
-[PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0): free for
-research, teaching and other noncommercial use. Commercial use needs a separate written agreement.
+**Releases made from now on** are under the [Prismia Beta Evaluation Licence](BETA-LICENSE.md): free during the beta, with a
+licence key, for academic and commercial work. Copyright 2026 Bruno Pannunzio. All rights reserved.
 
-Copyright 2026 Advanced Bioimaging Unit, Institut Pasteur de Montevideo and Universidad de la
-República.
+**Downloads up to and including v0.1.1** remain under
+[PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0), with the notice shipped in them.
